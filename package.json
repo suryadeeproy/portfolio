@@ -1,0 +1,17 @@
+{
+  "name": "surya-portfolio",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Surya Deep Roy \u2014 software engineer portfolio with a built-in AI assistant. Zero dependencies.",
+  "scripts": {
+    "start": "node server.js",
+    "add-project": "node scripts/add-project.js",
+    "test:brain": "node scripts/test-brain.js",
+    "test:suite": "node scripts/brain-suite.js",
+    "add-certificate": "node scripts/add-certificate.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
