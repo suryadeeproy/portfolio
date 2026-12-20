@@ -1,0 +1,160 @@
+[
+  {
+    "id": "cosmos",
+    "name": "COSMOS",
+    "kicker": "AI Root Cause Investigation System",
+    "tagline": "Evidence in, traceable conclusions out. Nothing is asserted that no file supports.",
+    "featured": true,
+    "status": "Live",
+    "category": "AI / ML",
+    "description": "An AI-assisted root cause investigation engine. Feed it logs, spreadsheets, PDFs, images and CCTV video; it rebuilds the incident timeline, tests competing explanations and predicts the most likely root cause with a confidence score and citations back to the exact source.",
+    "highlights": [
+      "8-stage pipeline: ingestion, extraction, normalization, timeline reconstruction, anomaly detection, correlation, hypothesis evaluation, determination and reporting.",
+      "NumPy statistical anomaly detection (robust z-score, IQR, trend), OpenCV frame analysis and log-odds probabilistic scoring.",
+      "A 0.45 confidence floor blocks weak conclusions, so the engine declines to conclude instead of guessing.",
+      "Causal graphs, 5-Whys, and PDF / HTML / Markdown / JSON / CSV reports. An optional Claude layer only polishes wording and can never change the verdict.",
+      "Validated on 12 incident scenarios."
+    ],
+    "stack": [
+      "Python",
+      "FastAPI",
+      "SQLite",
+      "NumPy",
+      "OpenCV",
+      "Claude API",
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "live": "https://cosmos-dj5rard7h-cosmos-418d.vercel.app/",
+    "github": "https://github.com/suryadeeproy/COSMOS",
+    "images": [
+      "assets/projects/cosmos/1.webp",
+      "assets/projects/cosmos/2.webp",
+      "assets/projects/cosmos/3.webp",
+      "assets/projects/cosmos/4.webp"
+    ],
+    "aliases": [
+      "cosmos",
+      "root cause",
+      "rca",
+      "investigation engine"
+    ]
+  },
+  {
+    "id": "autovalue-ai",
+    "name": "AutoValue AI",
+    "kicker": "Used Car Price Prediction",
+    "tagline": "Know the real value of your car.",
+    "featured": true,
+    "status": "Live",
+    "category": "Machine Learning",
+    "description": "A machine learning app that estimates the resale price of a used car in lakhs from 23 inputs such as brand, model, variant, age, kilometres driven, fuel, transmission, engine, power, owner history, location and more. Wrapped in a cinematic dark interface.",
+    "highlights": [
+      "Compared Linear Regression, Random Forest and Gradient Boosting using MAE, RMSE and R², and selected a Random Forest Regressor.",
+      "Saved preprocessing pipeline and trained model (Joblib) so every prediction goes through exactly the same transformations as training.",
+      "Full flow from analysis notebook to a deployed prediction form that returns the estimated price instantly."
+    ],
+    "stack": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "Scikit-learn",
+      "Flask",
+      "Matplotlib",
+      "Seaborn",
+      "Joblib",
+      "Jupyter Notebook"
+    ],
+    "live": "https://autovalue-ai-frontend.vercel.app/",
+    "github": "https://github.com/suryadeeproy/Used-Car-Price-Prediction",
+    "images": [
+      "assets/projects/autovalue-ai/1.webp",
+      "assets/projects/autovalue-ai/2.webp",
+      "assets/projects/autovalue-ai/3.webp"
+    ],
+    "aliases": [
+      "autovalue",
+      "auto value",
+      "car price",
+      "used car",
+      "car valuation",
+      "car prediction",
+      "price prediction"
+    ]
+  },
+  {
+    "id": "hackathon-team-maker",
+    "name": "Hackathon Team Maker",
+    "kicker": "AI Team Formation Platform",
+    "tagline": "Tell us who you are, we'll find who you need.",
+    "featured": true,
+    "status": "Live",
+    "category": "AI / Full-Stack",
+    "description": "A platform that forms balanced hackathon teams from participants' skills, experience, interests and working style, then explains every team in plain language. Participants can also look up their own best teammates.",
+    "highlights": [
+      "TF-IDF with cosine similarity for interest overlap, plus a skill-complementarity score that rewards teammates who fill each other's gaps.",
+      "Team optimizer: greedy seeding followed by local-search swaps that maximise coverage, complementarity, shared interest, experience balance and role diversity.",
+      "Organizer dashboard with admin login, roles, audit log, analytics and CSV import/export.",
+      "Plain-language explanations for each team, with a template mode that needs no API key. Backed by 47 backend and 11 frontend tests."
+    ],
+    "stack": [
+      "Python",
+      "FastAPI",
+      "React",
+      "Vite",
+      "Tailwind CSS",
+      "Scikit-learn",
+      "SQLite",
+      "Docker"
+    ],
+    "live": "https://ai-hackathon-team-maker.vercel.app/",
+    "github": "https://github.com/suryadeeproy/Hackathon_team_maker_AI",
+    "images": [
+      "assets/projects/hackathon-team-maker/1.webp",
+      "assets/projects/hackathon-team-maker/2.webp"
+    ],
+    "aliases": [
+      "hackathon",
+      "team maker",
+      "team builder",
+      "hackathon team builder",
+      "teammates"
+    ]
+  },
+  {
+    "id": "whisper",
+    "name": "Whisper",
+    "kicker": "Anonymous Feedback App",
+    "tagline": "Hear what people really think.",
+    "featured": false,
+    "status": "Live",
+    "category": "Full-Stack / NLP",
+    "description": "A no-sign-up anonymous feedback platform. Create a room, share it by code or QR link, and collect categorised feedback with upvotes in an auto-refreshing live feed, with a live sentiment dashboard beside it.",
+    "highlights": [
+      "Custom NLP moderation module: lexicon-based sentiment analysis that understands negation and intensifiers, and a profanity filter that catches leetspeak and masked words.",
+      "Live analytics charts powered by the sentiment engine.",
+      "Secured REST API with per-IP rate limiting, Helmet headers, input size limits and admin-key moderation."
+    ],
+    "stack": [
+      "React",
+      "Vite",
+      "Node.js",
+      "Express",
+      "Recharts",
+      "Framer Motion"
+    ],
+    "live": "https://whisper-delta-eight.vercel.app/",
+    "github": "https://github.com/suryadeeproy/Whisper",
+    "images": [
+      "assets/projects/whisper/1.webp",
+      "assets/projects/whisper/2.webp",
+      "assets/projects/whisper/3.webp"
+    ],
+    "aliases": [
+      "whisper",
+      "anonymous feedback",
+      "feedback app"
+    ]
+  }
+]

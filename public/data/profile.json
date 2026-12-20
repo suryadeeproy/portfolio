@@ -1,0 +1,211 @@
+{
+  "name": "Surya Deep Roy",
+  "shortName": "Surya",
+  "initials": "SDR",
+  "title": "Software Engineer",
+  "roles": [
+    "Python Developer",
+    "Machine Learning",
+    "Data Analysis",
+    "Full-Stack Developer"
+  ],
+  "headline": "I build software that thinks, explains itself, and ships.",
+  "location": "Asansol, West Bengal, India",
+  "phone": "+91 9382656653",
+  "email": "aec.cse.2024suryadeeproy@gmail.com",
+  "links": {
+    "github": "https://github.com/suryadeeproy/",
+    "linkedin": "https://www.linkedin.com/in/surya-deep-roy-7b8111320/",
+    "leetcode": ""
+  },
+  "resume": "assets/Surya_Deep_Roy_Resume.pdf",
+  "photo": "assets/img/portrait.webp",
+  "photo2": "assets/img/portrait-2.webp",
+  "status": "Open to internships and entry-level roles",
+  "summary": "Third-year Computer Science student seeking an internship or entry-level opportunity as a Python Developer or in machine learning, data analysis or full-stack development. Hands-on with Python, SQL, Pandas, FastAPI and React through deployed projects and an ongoing part-time training role.",
+  "about": "I'm a Third-year Computer Science student seeking an internship or entry-level opportunity as a Python Developer or in machine learning, data analysis or full-stack development. Hands-on with Python, SQL, Pandas, FastAPI and React through multiple deployed projects and a ongoing training role.",
+  "education": {
+    "school": "Asansol Engineering College",
+    "degree": "Bachelor of Technology in Computer Science and Engineering",
+    "period": "2024 – 2028",
+    "place": "West Bengal, India",
+    "cgpa": "8.07/10",
+    "classXII": "72.6%",
+    "classX": "72%"
+  },
+  "experience": [
+    {
+      "role": "Online Trainer",
+      "org": "RB Web Solution",
+      "period": "Jun 2026 – Present",
+      "type": "Part-time · Online · Ongoing",
+      "focus": "Data Analysis, Machine Learning, Power BI, Excel & Web Development",
+      "points": [
+        "Selected as an Online Trainer for a part-time role, delivering training in Data Analysis, Machine Learning, Power BI, Excel and Web Development.",
+        "Train batches of 10 students at a time in live online sessions, using Python, Pandas, Scikit-learn, Power BI and Excel to build data analysis and ML skills, and HTML, CSS and React to teach website development."
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "Languages",
+      "items": [
+        "Python",
+        "SQL",
+        "C++",
+        "JavaScript",
+        "Java"
+      ]
+    },
+    {
+      "group": "Backend",
+      "items": [
+        "FastAPI",
+        "Flask",
+        "REST APIs",
+        "Node.js"
+      ]
+    },
+    {
+      "group": "Frontend",
+      "items": [
+        "React",
+        "Next.js",
+        "HTML",
+        "CSS"
+      ]
+    },
+    {
+      "group": "Databases",
+      "items": [
+        "MySQL",
+        "SQLite"
+      ]
+    },
+    {
+      "group": "ML & Data",
+      "items": [
+        "Pandas",
+        "NumPy",
+        "Matplotlib",
+        "Scikit-learn",
+        "OpenCV",
+        "Power BI",
+        "Excel"
+      ]
+    },
+    {
+      "group": "Concepts",
+      "items": [
+        "Data Structures & Algorithms",
+        "Machine Learning",
+        "Data Analysis",
+        "Data Visualization",
+        "Anomaly Detection"
+      ]
+    },
+    {
+      "group": "Tools",
+      "items": [
+        "Git",
+        "GitHub",
+        "Jupyter Notebook"
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "value": "99/100",
+      "label": "NPTEL Programming in Java",
+      "detail": "Scored 99/100 in NPTEL (IIT Kharagpur) Programming in Java, placing in the top 2% of all participants nationwide."
+    },
+    {
+      "value": "10",
+      "label": "Students taught at a time",
+      "detail": "Train batches of 10 students at a time in live online sessions as an Online Trainer at RB Web Solution, teaching Python, Pandas, Scikit-learn, Power BI, Excel and web development."
+    },
+    {
+      "value": "100+",
+      "label": "LeetCode problems",
+      "detail": "Solved 100+ Data Structures and Algorithms problems on LeetCode, strengthening problem-solving and coding efficiency."
+    },
+    {
+      "value": "8.07",
+      "label": "CGPA (out of 10)",
+      "detail": "B.Tech Computer Science and Engineering at Asansol Engineering College."
+    }
+  ],
+  "answers": {
+    "availability": "I'm open to internships and entry-level roles as a Python Developer or in machine learning, data analysis or full-stack development. I also teach part-time online, which is ongoing, so for exact start dates please message me directly.",
+    "goals": "I want an internship or entry-level role where I can build real products with Python, ML and full-stack tools, keep learning from experienced engineers, and ship things people actually use.",
+    "strengths": "From what I've done so far: taking an idea from data and models all the way to a deployed product (COSMOS, AutoValue AI, Whisper and Hackathon Team Maker are all live), problem solving (100+ LeetCode problems), and explaining technical topics clearly, which I practise every week as an online trainer.",
+    "weaknesses": null,
+    "hobbies": null,
+    "languages": null,
+    "relocation": null,
+    "salary": null,
+    "story": null
+  },
+  "services": [
+    {
+      "title": "Machine Learning & AI",
+      "line": "Models that explain themselves",
+      "text": "From a root-cause engine that refuses to guess below a confidence floor to a Random Forest that prices used cars. I compare models properly, save the preprocessing pipeline and ship the result behind a real interface.",
+      "tags": [
+        "Scikit-learn",
+        "NumPy",
+        "OpenCV",
+        "Pandas",
+        "Anomaly Detection"
+      ]
+    },
+    {
+      "title": "Data Analysis & Visualization",
+      "line": "Raw data in, decisions out",
+      "text": "Cleaning, exploring and presenting data with Python, Pandas, Matplotlib, Power BI and Excel. I also teach this to live online batches every week.",
+      "tags": [
+        "Pandas",
+        "Matplotlib",
+        "Seaborn",
+        "Power BI",
+        "Excel"
+      ]
+    },
+    {
+      "title": "Backend & APIs",
+      "line": "Clean, fast, documented",
+      "text": "REST APIs and services in Python and Node.js, backed by SQLite or MySQL. Built to be called by a real frontend, not just tested in a notebook.",
+      "tags": [
+        "FastAPI",
+        "Flask",
+        "REST APIs",
+        "Node.js",
+        "SQLite",
+        "MySQL"
+      ]
+    },
+    {
+      "title": "Full-Stack Web",
+      "line": "Python for the brain, React for the face",
+      "text": "Responsive interfaces in React and Next.js wired to my own APIs and deployed live, like COSMOS, Whisper and Hackathon Team Maker.",
+      "tags": [
+        "React",
+        "Next.js",
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ]
+    },
+    {
+      "title": "Teaching & Mentoring",
+      "line": "10 students, live, every batch",
+      "text": "Online Trainer at RB Web Solution. I run live sessions for batches of 10 students covering data analysis, machine learning and web development.",
+      "tags": [
+        "Live online",
+        "Python",
+        "Power BI",
+        "React"
+      ]
+    }
+  ]
+}
